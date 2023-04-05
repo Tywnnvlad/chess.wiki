@@ -3,7 +3,8 @@
 \
 <span dir="">Chess is a strategic game played between two opponents on a square board that is composed of 64 alternating smaller dark and light squares. Players are assigned a set of 16 pieces, one set black, and the other white. The 16 pieces are made up of six different types: eight pawns, two rooks, two knights, two bishops, one queen and one king. At the start of the game, the pieces are arranged as follows:</span>
 
-<a href="https://en.wikipedia.org/wiki/Chessboard"><img src="uploads/5350a3d8bc328471942d9a8aa21adbc4/game_setup.png" /></a>
+<a href="https://en.wikipedia.org/wiki/Chessboard">![2](https://user-images.githubusercontent.com/6371820/229994334-d957de24-20af-4514-ab0c-ae944448a264.png)</a>
+
 
 Image source: [FIDE](https://www.fide.com/)
 
@@ -61,7 +62,8 @@ Algebraic notation is the method by which chess games are recording move by move
 
 The algebraic notation system of coordinates can be seen in the following image:
 
-<a href="https://en.wikipedia.org/wiki/Algebraic_notation_(chess)"><img src="uploads/061ac4cc112e105ff70ba61741faaa75/algebraic_notation.png" /></a>
+<a href="https://en.wikipedia.org/wiki/Algebraic_notation_(chess)">![3](https://user-images.githubusercontent.com/6371820/229994439-37926c1f-86aa-464c-9bf2-8e4aa1690a3b.png)</a>
+
 
 Image source: [FIDE](<https://www.fide.com/>)
 
